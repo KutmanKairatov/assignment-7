@@ -1,6 +1,5 @@
 import java.util.*;
 
-// Two closest points
 public class Task15 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -13,7 +12,6 @@ public class Task15 {
         ArrayList<Integer> sorted = new ArrayList<>(list);
         Collections.sort(sorted);
 
-        // closest points are neighbours after sorting
         long min = Long.MAX_VALUE;
         int a = 0;
         int b = 0;
@@ -26,7 +24,6 @@ public class Task15 {
             }
         }
 
-        // original positions (starting from 1)
         int first = list.indexOf(a) + 1;
         int second = list.indexOf(b) + 1;
         System.out.println(min);

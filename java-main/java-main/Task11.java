@@ -1,6 +1,5 @@
 import java.util.*;
 
-// Sort one line of integers
 public class Task11 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

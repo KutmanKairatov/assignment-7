@@ -1,6 +1,5 @@
 import java.util.*;
 
-// Print in reverse order
 public class Task6 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);

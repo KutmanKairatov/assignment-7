@@ -1,6 +1,5 @@
 import java.util.*;
 
-// Smallest first, next smallest last, and so on
 public class Task13 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
